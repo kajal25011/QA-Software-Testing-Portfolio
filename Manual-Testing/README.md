@@ -15,8 +15,8 @@ OrangeHRM Demo Application
 - Assigning severity and priority
 
 ## Project Files
-1. OrangeHRM Test Cases – 10 test cases
-2. Sample Bug Reports – 10 practice bug reports
+1. [OrangeHRM Test Cases](../orangehrmtestcases.xlsx)
+2. [Sample Bug Reports](../bugs%20(2).xlsx)
 
 ## Skills Demonstrated
 - Manual Testing
