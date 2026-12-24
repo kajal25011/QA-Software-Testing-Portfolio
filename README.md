@@ -21,23 +21,16 @@ I have practical knowledge of Manual Testing, Test Case Writing, Bug Reporting, 
 
 ## 📂 Projects
 
-### 1. OrangeHRM – Manual Testing
-- Created 10 manual test cases.
-- Tested login functionality and different scenarios.
-- Documented expected and actual results.
+## Projects
 
-### 2. Bug Reporting Practice
-- Prepared 10 sample bug reports.
-- Documented steps to reproduce, expected results, actual results, severity and priority.
+### 1. Manual Testing – OrangeHRM
+- [Manual Testing Documentation](Manual-Testing/README.md)
+- [OrangeHRM Test Cases](orangehrmtestcases.xlsx)
+- [Sample Bug Reports](bugs%20(2).xlsx)
 
-### 3. Selenium Automation Testing
-- Practiced browser automation using Python and Selenium.
-- Automated login and e-commerce website scenarios.
-
-### 4. API Testing with Postman
-- Practiced sending API requests.
-- Validated HTTP status codes and JSON responses.
-
+### 2. Automation Testing – SauceDemo
+- [Automation Project](SauceDemo-Automation/README.md)
+- [Selenium Python Script](saucedemo_automation.py)
 ## 🎯 Career Objective
 
 Looking for an opportunity as a QA Tester / Software Testing Intern where I can apply my testing knowledge and improve my practical skills.
